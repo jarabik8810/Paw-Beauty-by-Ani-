@@ -1,0 +1,659 @@
+/* ===== Alapok ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --dark-green: #163808;
+  --sage-green: #afc687;
+  --olive-green: #91ab63;
+  --light-green: #e8f1d0;
+  --soft-green: #c4d59f;
+  --cream: #f9fdee;
+  --gold: #bfb150;
+  --text-secondary: #536642;
+  --heading-font: "Fraunces", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--dark-green);
+  font-family: "Nunito", Arial, sans-serif;
+}
+
+ul {
+  list-style: none;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+}
+
+/* ===== Közös elemek ===== */
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1.5rem;
+}
+
+.section-title {
+  background-color: var(--dark-green);
+  color: var(--cream);
+  padding: 0.8rem 3rem;
+  border-radius: 12px 40px;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 400;
+  text-align: center;
+}
+
+.angebot,
+.galerie {
+  background-color: var(--light-green);
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: 10rem;
+  padding: 1rem 2rem;
+}
+
+.logo-img {
+  display: block;
+  width: 8rem;
+  border-radius: 50px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.8rem 2rem;
+}
+
+nav a {
+  color: var(--dark-green);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  color: var(--olive-green);
+}
+
+/* ===== Über uns ===== */
+.uberUns {
+  display: flex;
+  min-height: 34rem;
+  background-color: var(--light-green);
+}
+.uberUns-img {
+  position: relative;
+  width: 50%;
+}
+.uberUns-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.uberUns-description {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+  padding: 4rem clamp(1.5rem, 5vw, 5rem);
+}
+
+.uberUns-description h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.uberUns-description h2 {
+  max-width: 32rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 3px solid var(--gold);
+  color: var(--text-secondary);
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.uberUns-description p {
+  max-width: 34rem;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.uberUns-description .slogan {
+  margin: 0.5rem 0 0;
+  font-family: var(--heading-font);
+  font-size: 1.35rem;
+  color: var(--text-secondary);
+}
+
+/* ===== Pflegeangebot ===== */
+.angebot-list {
+  width: 100%;
+  max-width: 55rem;
+  margin: 2rem 0 3rem;
+}
+.intro {
+  margin-top: 1.5rem;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.angebot-list li {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--sage-green);
+}
+
+.service-icon {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  background-color: var(--cream);
+  font-size: 2rem;
+}
+
+.angebot-list h3 {
+  width: 35%;
+  font-size: 1.35rem;
+}
+.angebot-list p {
+  flex: 1;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--gold);
+  line-height: 1.6;
+}
+.angebot-list .beratung {
+  border-radius: 50px;
+  background-color: var(--soft-green);
+}
+
+.komplett {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 45rem;
+}
+
+.komplett p {
+  margin-top: 1.5rem;
+  padding: 1.5rem 2rem;
+  border: 2px solid var(--olive-green);
+  border-radius: 30px;
+  background-color: var(--cream);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ===== Preise ===== */
+.preise-list {
+  width: 100%;
+  max-width: 50rem;
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+}
+
+.preise-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--soft-green);
+  font-weight: 500;
+}
+
+.preise-list li:last-child {
+  border-bottom: none;
+}
+.preise-list li::before {
+  content: "🐾";
+  color: transparent;
+  text-shadow: 0 0 0 var(--dark-green);
+}
+.preise-list li span:first-of-type {
+  flex: 1;
+}
+.preise-list small {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.price {
+  min-width: 6.5rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  background-color: var(--light-green);
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.preise-info {
+  width: 100%;
+  max-width: 45rem;
+  margin-top: 1.5rem;
+  padding: 1.2rem 2rem;
+  border: 1px solid var(--gold);
+  border-radius: 50px;
+  background-color: var(--light-green);
+  font-style: italic;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.preise-hinweis {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* ===== Wichtige Infos ===== */
+.infos-cards {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  max-width: 70rem;
+  margin-top: 2rem;
+}
+
+.info-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  background-color: var(--light-green);
+  line-height: 1.6;
+}
+
+.info-card h3 {
+  font-size: 1.6rem;
+}
+.info-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.info-card li {
+  padding-left: 1rem;
+  border-left: 3px solid var(--olive-green);
+}
+.info-footer {
+  margin-top: auto;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* ===== Galerie ===== */
+.galerie-fotos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 70rem;
+  margin-top: 2rem;
+}
+
+.galerie-fotos button {
+  width: calc((100% - 3rem) / 3);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 3px solid var(--gold);
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.galerie-fotos img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.galerie-fotos button:hover img {
+  transform: scale(1.05);
+}
+
+.lightbox {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  border: none;
+  background-color: rgba(22, 56, 8, 0.95);
+}
+
+.lightbox[open] {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+.lb-img {
+  max-width: 80%;
+  max-height: 90%;
+  border-radius: 12px;
+}
+
+.lightbox button {
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--cream);
+  color: var(--dark-green);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.lightbox .lb-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+/* ===== Kontakt ===== */
+.kontakt {
+  display: flex;
+  min-height: 32rem;
+}
+.kontakt-info,
+.kontakt-map {
+  width: 50%;
+}
+
+.kontakt-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 4rem clamp(1.5rem, 5vw, 5rem);
+}
+
+.kontakt-info ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.kontakt-info a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--dark-green);
+  font-size: 1.1rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.kontakt-info a:hover {
+  text-decoration: underline;
+}
+
+.ikon {
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  padding: 0.7rem;
+  border-radius: 50%;
+  background-color: var(--dark-green);
+  fill: none;
+  stroke: var(--cream);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.kontakt-map {
+  display: flex;
+}
+.kontakt-map iframe {
+  width: 100%;
+  min-height: 22rem;
+  border: none;
+}
+
+/* ===== Footer ===== */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1.5rem clamp(1.5rem, 5vw, 5rem);
+  border-top: 3px solid var(--gold);
+  background-color: var(--dark-green);
+  color: var(--cream);
+  font-size: 0.95rem;
+}
+
+/* ===== Telefon és tablet ===== */
+@media (max-width: 800px) {
+  header,
+  .uberUns,
+  .infos-cards,
+  .kontakt,
+  .footer {
+    flex-direction: column;
+  }
+  nav ul {
+    justify-content: center;
+  }
+  .uberUns-img,
+  .uberUns-description,
+  .kontakt-info,
+  .kontakt-map {
+    width: 100%;
+  }
+  .uberUns-img {
+    height: 20rem;
+  }
+  .angebot-list li {
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+  }
+  .angebot-list h3 {
+    width: 100%;
+  }
+  .angebot-list p {
+    padding-left: 0;
+    border-left: none;
+  }
+  .angebot-list .beratung {
+    border-radius: 20px;
+  }
+  .galerie-fotos button {
+    width: calc((100% - 1.5rem) / 2);
+  }
+  .lb-img {
+    max-width: 65%;
+  }
+  .footer {
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ===== Sticky header ===== */
+html {
+  scroll-padding-top: 7rem;
+} /* a header ne takarja a címeket */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  min-height: 6rem;
+  padding: 0.5rem 2rem;
+  background-color: var(--cream);
+  border-bottom: 1px solid var(--soft-green);
+}
+
+.logo-img {
+  width: 5rem;
+}
+
+/* ===== Fel gomb ===== */
+.fel {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  background-color: var(--dark-green);
+  color: var(--cream);
+  font-size: 1.5rem;
+  text-decoration: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+.fel.latszik {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 800px) {
+  html {
+    scroll-padding-top: 8rem;
+  }
+  header {
+    gap: 0.5rem;
+  }
+  .logo-img {
+    width: 3.5rem;
+  }
+  nav {
+    max-width: 100%;
+    overflow-x: auto;
+  } /* a menü oldalra húzható */
+  nav ul {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 1.2rem;
+    padding-bottom: 0.3rem;
+  }
+}
+
+/* ===== Hamburger menü ===== */
+.hamburger {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  html {
+    scroll-padding-top: 5rem;
+  }
+  header {
+    flex-direction: row;
+  }
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 3rem;
+    height: 3rem;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--dark-green);
+    cursor: pointer;
+  }
+  .hamburger span {
+    width: 1.5rem;
+    height: 3px;
+    border-radius: 3px;
+    background-color: var(--cream);
+    transition: transform 0.3s, opacity 0.3s;
+  }
+  /* nyitott menünél X alakú lesz */
+  .hamburger[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .hamburger[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 5rem);
+    overflow-y: auto;
+    background-color: var(--cream);
+    border-bottom: 3px solid var(--gold);
+  }
+  header nav.nyitva {
+    display: block;
+  }
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: 0.5rem 0;
+  }
+  header nav li {
+    width: 100%;
+    text-align: center;
+  }
+  header nav a {
+    display: block;
+    padding: 0.8rem;
+  }
+}
